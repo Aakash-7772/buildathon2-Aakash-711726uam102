@@ -21,7 +21,7 @@ if st.button("Calculate my BMI"):
         st.warning(f"{name}, your BMI is {bmi:.1f}: {category}")
     else:
         category, tip = "Obese", "Talk to a doctor about a healthy plan."
-        st.error(f"{name}, your BMI is {bmi:.1f}: {category}")
+        st.error(f"{name} your BMI is {bmi:.1f}: {category}")
     m1, m2 = st.columns(2)
     m1.metric("BMI", f"{bmi:.1f}")
     m2.metric("Category", category)
